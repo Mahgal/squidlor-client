@@ -13,10 +13,9 @@ Python client for the [Squidlor Aggregator REST API](https://docs.squidlor.com/a
 pip install squidlor-client
 ```
 
-From source:
+From source (clone or download this repository, then):
 
 ```bash
-git clone <this-repo>
 cd squidlor-client
 pip install .
 ```

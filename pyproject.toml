@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "squidlor-client"
+version = "0.1.0"
+description = "Python client for the Squidlor Aggregator REST API (keyless-first, stdlib only)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Borjigin Mahgal" }]
+keywords = ["squidlor", "oracle", "price-feed", "arc", "api-client"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Documentation = "https://docs.squidlor.com/api"
+API = "https://api.squidlor.com/aggregator"
+
+[tool.setuptools.packages.find]
+where = ["src"]
